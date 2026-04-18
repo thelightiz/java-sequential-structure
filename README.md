@@ -1,6 +1,6 @@
 # Java Sequential Exercises
 
-This repository contains solutions to basic Java exercises focused on sequential structure.
+This repository contains 6 basic Java exercises focused on sequential structure.
 
 ## Exercise 01
 Read two integers and print their sum.
@@ -9,13 +9,13 @@ Read two integers and print their sum.
 Read the radius of a circle and calculate its area.
 
 ## Exercise 03
-Read four integers and compute the difference between products.
+Difference between products of numbers.
 
 ## Exercise 04
-Read employee data and calculate salary.
+Employee salary calculation.
 
 ## Exercise 05
-Read product data and calculate total payment.
+Product purchase calculation.
 
 ## Exercise 06
-Read three floating-point values and calculate several geometric areas.
+Multiple geometric area calculations.
